@@ -61,7 +61,7 @@ cmake --build build
 ./build/smbscan --authorized -t 10.10.10.40 -o 6000 -v
 ```
 
-## ptions
+## Options
 
 | Flag | Description | Default |
 |:---|:---|:---|
