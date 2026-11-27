@@ -16,7 +16,7 @@ A lightweight, template-based scanner for SMB security checks.
 
 ---
 
-## ⚡ Features
+## Features
 
 - SMB1 and SMB2/3 detection
 - SMB signing and encryption checks
@@ -26,7 +26,7 @@ A lightweight, template-based scanner for SMB security checks.
 - JSON output
 - Configurable timeouts and scan scope
 
-## 🛠️ Installation
+## Installation
 
 ```bash
 sudo apt update
@@ -36,7 +36,7 @@ cmake -B build
 cmake --build build
 ```
 
-## 🚀 Usage
+## Usage
 
 ```bash
 ./build/smbscan --authorized -t 10.10.10.40 -v
@@ -61,7 +61,7 @@ cmake --build build
 ./build/smbscan --authorized -t 10.10.10.40 -o 6000 -v
 ```
 
-## ⚙️ Options
+## ptions
 
 | Flag | Description | Default |
 |:---|:---|:---|
@@ -76,7 +76,7 @@ cmake --build build
 | `-j` | JSON output file | — |
 | `-v` | Show collected facts | Disabled |
 
-## 🧩 Templates
+## Templates
 
 Detection rules are stored in `templates/*.tpl`.
 
@@ -93,7 +93,7 @@ match: smb2.encryption eq false
 
 Add a new `.tpl` file to create a rule. **No recompilation needed.**
 
-## 🔍 Collected Facts
+## Collected Facts
 
 | Fact | Description |
 |:---|:---|
@@ -111,7 +111,7 @@ Add a new `.tpl` file to create a rule. **No recompilation needed.**
 > Findings are indicators, not confirmed vulnerabilities. Verify patch levels and vulnerability status independently.
 
 > [!WARNING]
-> This project is for nefarious purposes only, never try into systems you are NOT authorized.
+> Educational purposes only. never try into systems you are NOT authorized.
 
 ---
 
